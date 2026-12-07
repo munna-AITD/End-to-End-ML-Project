@@ -1,0 +1,6 @@
+Agenda
+
+1 -Setup the github {Repository}
+a) new environment
+b  setup.pyc
+c) requirements.txt
