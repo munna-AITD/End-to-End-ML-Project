@@ -1,2 +1,1 @@
-# End-to-End-ML-Project
-This is end to end ML project
+## End to End Machine Learning Project
