@@ -4,3 +4,5 @@ Agenda
 a) new environment
 b  setup.pyc
 c) requirements.txt
+
+2 src folder and build the packages
